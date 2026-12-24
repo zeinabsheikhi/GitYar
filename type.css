@@ -1,0 +1,10 @@
+@font-face{font-family:Vazirmatn;src:url("vazir-400.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url("vazir-700.ttf") format("truetype");font-weight:700;font-display:swap}
+html body{font:400 17px/2 Vazirmatn,Tahoma,sans-serif}
+body :is(button,select,textarea,input,summary,option,output){font-family:Vazirmatn,Tahoma,sans-serif}
+body :is(button,summary){font-weight:700}
+body header h1{font-size:clamp(28px,4vw,36px);line-height:1.55;margin:6px 0}
+body section h2{font-size:clamp(21px,3vw,25px);line-height:1.7;margin-bottom:10px}
+body :is(pre,code,form input){font-family:Consolas,"Liberation Mono",monospace,Vazirmatn;line-height:1.85}
+body small{font-size:15px}
+@media(max-width:600px){html body{font-size:16px;line-height:1.95}}

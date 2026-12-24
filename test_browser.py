@@ -35,7 +35,7 @@ check(document.querySelectorAll('.copyBox button').length>300,'copy')
 """}
 with tempfile.TemporaryDirectory() as tmp:
  path=pathlib.Path(tmp)
- for f in [*root.glob('*.js'),root/'theme.css',root/'brand.svg']:shutil.copy(f,path)
+ for f in [*root.glob('*.js'),root/'theme.css',root/'type.css',*root.glob('*.ttf'),root/'brand.svg']:shutil.copy(f,path)
  for name,code in tests.items():
   html=(root/(name+'.html')).read_text('utf-8-sig')
   script="""<script>(()=>{function check(ok,msg){if(!ok)throw Error(msg)}
@@ -46,4 +46,5 @@ with tempfile.TemporaryDirectory() as tmp:
   title=result.stdout.decode('utf8').split('<title>')[1].split('</title>')[0]
   print(name,title)
   assert title=='GY-PASS'
+
 
