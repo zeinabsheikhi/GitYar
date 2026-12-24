@@ -30,7 +30,7 @@ function ancestors(c){
 function run(c){
  const [,op,arg,name]=c.split(/\s+/)
  if(c.startsWith('edit ')){
- const f=name?arg:files[0],value=name?c.slice(6+f.length):arg
+ const f=arg?op:files[0],value=arg?c.slice(6+f.length):op
  if(!files.includes(f)||!value)return 'edit index.html B'
  tree[f]=value;return 'فایل ویرایش شد'
  }
@@ -102,3 +102,4 @@ select.onchange()
 el('#yes').onclick=()=>el('#advice').textContent=paths[select.value][1]
 el('#no').onclick=()=>el('#advice').textContent=paths[select.value][2]
 })()
+

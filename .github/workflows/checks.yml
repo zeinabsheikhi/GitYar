@@ -1,0 +1,21 @@
+name: Workshop checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 test_workshop.py
+      - run: for file in *.js; do node --check "$file" || exit 1; done
+      - run: python3 test_browser.py
+      - run: find wordpress -name '*.php' -exec php -l {} \; | tee /tmp/lint && ! grep -q 'Errors parsing' /tmp/lint
+      - run: composer validate --no-check-publish && composer dump-autoload
+        working-directory: wordpress/rost-card

@@ -32,8 +32,9 @@ const tests=[
  ['دریافت بدون ادغام؟','git fetch','git merge',0,6]]
 tests.forEach(([title,a,b])=>{let l=document.createElement('label');l.textContent=title+' ';l.style.display='block';let s=document.createElement('select');['انتخاب کن',a,b].forEach(t=>s.add(new Option(t)));l.append(s);$('#quiz').append(l)})
 $('#grade').onclick=()=>{
- const wrong=tests.filter((t,i)=>document.querySelectorAll('select')[i].selectedIndex!==t[3]+1)
+ const wrong=tests.filter((t,i)=>document.querySelectorAll('#quiz select')[i].selectedIndex!==t[3]+1)
  $('#score').textContent=(tests.length-wrong.length)+' از '+tests.length
  wrong.forEach(t=>{const a=document.createElement('a');a.href='LESSONS.html#s'+t[4];a.textContent=t[0]+' '+t[t[3]+1];$('#score').append(a)})
 }
 </script><script src="lab.js"></script></html>
+
