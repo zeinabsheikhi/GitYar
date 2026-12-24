@@ -1,29 +1,29 @@
-<!doctype html><html dir="rtl" lang="fa"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>گیت‌یار | کارگاه عملی</title>
-<style>body{max-width:880px;margin:auto;padding:20px;background:#f4f5ef;color:#143e36;font:16px/2 Tahoma}header,section{padding:24px;border-radius:20px;margin-bottom:16px;background:white}header,pre{background:#113d36;color:white}header small{color:#ffd39e}h1,h2{margin:0}a,button{display:inline-block;background:#ffdaa4;border:0;border-radius:10px;padding:6px 16px;color:#143e36;text-decoration:none;font:inherit;cursor:pointer;margin:4px}pre,input{direction:ltr;box-sizing:border-box;padding:12px;border-radius:10px;width:100%;font:16px/1.6 monospace;white-space:pre-wrap}summary{cursor:pointer}select{font:inherit;max-width:100%}output{display:block;color:#126557}</style>
-<header><small>۱۵ جلسه • ۷۰ تمرین • ۶ ساعت و نیم</small><h1>گیت‌یار</h1><p>از اصلاح یک دکمه تا تحویل تغییرات به تیم، روی یک فروشگاه آزمایشی کار کن.</p><a href="START.html">شروع کارگاه</a><a href="LESSONS.html">مرجع دستورها</a></header>
+<!doctype html><html dir="rtl" lang="fa"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>گیت‌یار | کارگاه عملی</title><link rel="icon" href="brand.svg">
+<style>body{max-width:880px;margin:auto;padding:20px;background:#f4f5ef;color:#143e36;font:16px/2 Tahoma}header,section{padding:24px;border-radius:20px;margin-bottom:16px;background:white}header,pre{background:#113d36;color:white}header small{color:#ffd39e}h1,h2{margin:0}a,button{display:inline-block;background:#ffdaa4;border:0;border-radius:10px;padding:6px 16px;color:#143e36;text-decoration:none;font:inherit;cursor:pointer;margin:4px}pre,input{direction:ltr;box-sizing:border-box;padding:12px;border-radius:10px;width:100%;font:16px/1.6 monospace;overflow-wrap:anywhere;white-space:pre-wrap}summary{cursor:pointer}select{font:inherit;max-width:100%}output{white-space:pre-line;overflow-wrap:anywhere;display:block;color:#126557}</style>
+<header><img src="brand.svg" alt="" width="58" style="float:left"><small>۱۵ جلسه • ۷۰ تمرین • ۶ ساعت و نیم</small><h1>گیت‌یار</h1><p>از اصلاح یک دکمه تا تحویل تغییرات به تیم، روی یک فروشگاه آزمایشی کار کن.</p><a href="START.html">داشبورد و شروع کارگاه</a><a href="LESSONS.html">مرجع دستورها</a></header>
 <section><h2>آزمایشگاه استیج</h2>فایل ابتدا A است. با edit B آن را ویرایش کن، سپس git add index.html بزن. حالا با edit C دوباره تغییرش بده و با git commit -m "demo" ثبت کن. کدام نسخه ثبت شد؟
 <pre id="state"></pre><form><input aria-label="دستور آزمایشی" placeholder="git status" autocomplete="off"><button>اجرا</button><button type="reset">شروع دوباره</button></form>
-<output id="reply"></output><small>این شبیه‌ساز فقط دستورهای بالا و git status و git restore --staged index.html را می‌فهمد. هیچ دستوری روی سیستم اجرا نمی‌شود.</small></section>
+<output id="reply"></output><small>مدل تمرینی در حافظه است. با بارگذاری دوباره پاک می‌شود. از ↑ و ↓ برای تاریخچه و Tab برای پیشنهاد دستور استفاده کن. هر فایل یک مقدار دارد و ادغام در سطح فایل انجام می‌شود.</small>
+<details><summary>تمرین ساخت شاخه و تداخل</summary>از شروع دوباره استفاده کن. این دستورها را تک‌تک اجرا کن. هر نقطه یک کامیت و فلش‌ها والدهای آن هستند.
+<pre>git switch -c cart
+edit cart.php 2
+git add cart.php
+git commit -m "cart"
+git switch main
+edit cart.php 3
+git add .
+git commit -m "stock"
+git merge cart
+edit cart.php 4
+git add cart.php
+git commit -m "resolve"</pre></details><pre id="graph"></pre></section>
+<section><h2>نجات پروژه</h2>ابتدا git status را بخوان. FILE و ID را با مسیر یا شناسه واقعی جایگزین کن. این راهنما دستوری اجرا نمی‌کند.<br><select id="problem" aria-label="مشکل"></select><p id="question"></p><button id="yes">بله</button><button id="no">خیر</button><output id="advice"></output></section>
 <section><h2>آزمون کوتاه</h2><div id="quiz"></div><button id="grade">بررسی پاسخ‌ها</button><output id="score"></output></section>
-<section><h2>تمرین وردپرس • تحویل تغییر قالب</h2>فرض کن رنگ دکمه را در style.css عوض کرده‌ای، متن صفحه را در المنتور نوشته‌ای و یک تصویر هم در رسانه‌ها گذاشته‌ای. تیم فقط قالب را با Git منتشر می‌کند. کدام تغییر منتقل می‌شود؟
+<section><h2>تمرین وردپرس • تحویل تغییر قالب</h2><a href="wordpress/README.md">پروژه عملی قالب و افزونه</a> فرض کن رنگ دکمه را در style.css عوض کرده‌ای، متن صفحه را در المنتور نوشته‌ای و یک تصویر هم در رسانه‌ها گذاشته‌ای. تیم فقط قالب را با Git منتشر می‌کند. کدام تغییر منتقل می‌شود؟
 <details><summary>پاسخ و چک‌لیست تحویل</summary>فقط تغییر فایل CSS ثبت‌شده منتقل می‌شود. محتوای المنتور در پایگاه داده و تصویر معمولاً در uploads قرار دارد. روی محیط آزمایشی، انتقال محتوای همان صفحه و فایل رسانه را جدا هماهنگ کن. لینک تصویر، ظاهر موبایل و خرید آزمایشی را بررسی کن. دیتابیس زنده حاوی سفارش‌ها را با دیتابیس لوکال جایگزین نکن. wp-config.php و رمزها را در مخزن نگذار.</details></section>
 <section><h2>راهنمای رفع مشکل</h2><a href="LESSONS.html#s5">کامیت اشتباه</a><a href="LESSONS.html#s4">تداخل ادغام</a><a href="LESSONS.html#s6">رد شدن ارسال</a><a href="LESSONS.html#s10">توقف بازچینی</a></section>
 <script>
 const $=s=>document.querySelector(s)
-let disk='A',stage='A',head='A'
-function render(msg=''){$('#state').textContent='Working tree ['+disk+']  →  Stage ['+stage+']  →  HEAD ['+head+']';$('#reply').textContent=msg}
-render()
-$('form').onreset=()=>{disk=stage=head='A';render()}
-$('form').onsubmit=e=>{
- e.preventDefault();const c=$('input').value.trim();let msg=''
- if(/^edit [A-Z]$/.test(c))disk=c.slice(-1)
- else if(c==='git add index.html')stage=disk
- else if(c==='git restore --staged index.html')stage=head
- else if(/^git commit -m ".+"$/.test(c)){msg=head===stage?'تغییری برای ثبت نیست':'نسخه '+stage+' ثبت شد';head=stage}
- else if(c==='git status')msg=[stage!==head?'تغییر آماده ثبت':'',disk!==stage?'تغییر آماده‌نشده':''].filter(Boolean).join(' و ')||'وضعیت تمیز است'
- else msg='یکی از دستورهای نمونه را وارد کن.'
- render(msg);$('input').select()
-}
 const tests=[
  ['تفاوت استیج با آخرین کامیت؟','git diff','git diff --staged',1,2],
  ['اولین دریافت مخزن؟','git clone','git pull',0,6],
@@ -36,4 +36,4 @@ $('#grade').onclick=()=>{
  $('#score').textContent=(tests.length-wrong.length)+' از '+tests.length
  wrong.forEach(t=>{const a=document.createElement('a');a.href='LESSONS.html#s'+t[4];a.textContent=t[0]+' '+t[t[3]+1];$('#score').append(a)})
 }
-</script></html>
+</script><script src="lab.js"></script></html>
