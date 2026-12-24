@@ -22,4 +22,5 @@ Copy shop and automation into a separate empty directory outside this repository
 Run python test_workshop.py and node --check workshop.js. Open the pages locally to test the UI. Run python test_browser.py with Chrome installed. Pull requests and pushes to main run .github/workflows/checks.yml. The separate automation directory contains a teaching sample. No deployment is configured.
 
 ## Credits
-Practice topics inspired by Jadi’s Git and GitHub course on Maktabkhooneh. AI-assisted implementation and educational content. Vazirmatn is distributed under the SIL Open Font License included in the embedded font notices.
+Practice topics inspired by Jadi’s Git and GitHub course on Maktabkhooneh. AI-assisted implementation and educational content. Vazirmatn is distributed under the SIL Open Font License included in the OFL.txt file.
+
