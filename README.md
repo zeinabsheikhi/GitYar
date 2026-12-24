@@ -2,6 +2,8 @@
 
 # GitYar | گیت‌یار
 
+**[Live demo · اجرای آنلاین گیت‌یار](https://zeinabsheikhi.github.io/GitYar/)** · [کارگاه](https://zeinabsheikhi.github.io/GitYar/START.html) · [درسنامه](https://zeinabsheikhi.github.io/GitYar/LESSONS.html)
+
 Offline Persian Git workshop with 15 lessons, 70 exercises, 30 session questions, a five-question diagnostic and a multi-file branch simulator. Download the repository as a ZIP, extract it, then open index.html in a browser. No build, account or server is required for the local lessons.
 
 [راهنمای فارسی](README.fa.md) · [Roadmap](ROADMAP.md)

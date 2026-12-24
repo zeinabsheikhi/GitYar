@@ -1,5 +1,7 @@
 # گیت‌یار
 
+**[Live demo · اجرای آنلاین گیت‌یار](https://zeinabsheikhi.github.io/GitYar/)** · [کارگاه](https://zeinabsheikhi.github.io/GitYar/START.html) · [درسنامه](https://zeinabsheikhi.github.io/GitYar/LESSONS.html)
+
 از Code گزینه Download ZIP را انتخاب کن. پوشه را استخراج کن و index.html را باز کن. برای آزمون و شبیه‌ساز نیازی به نصب ابزار دیگری نداری. برای تمرین واقعی Git را نصب کن. دستورهای تمرینی برای PowerShell نوشته شده‌اند.
 
 ۱. برای شروع START.html را باز کن. با همان مرورگر و مسیر به تمرین‌ها برگرد.
