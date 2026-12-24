@@ -1,0 +1,7 @@
+/*
+Theme Name: Rost Lab
+Version: 1.0.0
+*/
+body{background:#f6f2e7;color:#123d34;font:18px/2 Tahoma;margin:5vw auto;max-width:760px;padding:20px}
+article{background:white;border-radius:22px;padding:30px}
+.rost-card{border-right:5px solid #e6a56d;padding:15px;background:#eff7f3}

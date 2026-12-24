@@ -1,0 +1,23 @@
+{
+  "key": "group_rost_lab",
+  "title": "Rost \u00b7 Taste",
+  "fields": [
+    {
+      "key": "field_rost_taste",
+      "label": "Taste",
+      "name": "rost_taste",
+      "type": "text"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "post"
+      }
+    ]
+  ],
+  "active": true,
+  "modified": 1710000000
+}

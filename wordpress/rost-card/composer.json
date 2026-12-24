@@ -1,0 +1,14 @@
+{
+  "name": "gityar/rost-card",
+  "description": "GitYar training shortcode",
+  "type": "wordpress-plugin",
+  "license": "proprietary",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "GitYar\\": "src/"
+    }
+  }
+}
