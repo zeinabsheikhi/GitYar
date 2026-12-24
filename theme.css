@@ -1,0 +1,12 @@
+.filters,.exam,#dashboard{background:white;border-radius:16px;padding:14px;margin:12px 0}
+.filters button,.exam button,.star{float:none;background:#d7efe5;color:#165746;padding:5px 12px;font-size:14px;margin:6px}
+.star{display:block;margin-right:auto}
+#calendar{display:grid;grid-template-columns:repeat(14,1fr);gap:5px}
+#calendar i{height:20px;border-radius:5px}
+#review a{display:inline-block;padding:3px 10px;background:#eff5ef;margin:3px;border-radius:10px;font-size:14px}
+.exam label,.exam output{display:block}
+select{max-width:100%;margin:5px;font:inherit;border:1px solid #aac5ba;border-radius:9px;padding:4px}
+pre .keyword{color:#8cebd6}pre .flag{color:#ffd69a}code .keyword{color:#086650}code .flag{color:#9e3b15}
+[hidden]{display:none!important}.exam{scroll-margin:150px}
+header:before{content:'گیت‌یار   /   GIT YAR';display:block;color:#ffdda0;font-weight:bold}
+@media(max-width:600px){.tools>*{min-width:0}.tools{font-size:14px}}

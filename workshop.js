@@ -15,7 +15,7 @@
  let found=[],pos=0;
  input.oninput=()=>{
   const text=input.value.trim().toLowerCase();
-  found=text?all('article,section>h2').filter(a=>a.textContent.toLowerCase().includes(text)):[];
+  found=text?all('article,section>h2').filter(a=>!a.closest("[hidden]")&&a.textContent.toLowerCase().includes(text)):[];
   pos=0;label.textContent=found.length+' نتیجه';
  };
  function jump(){
