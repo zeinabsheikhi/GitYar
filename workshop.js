@@ -37,16 +37,20 @@
  exportBtn.onclick=()=>{
   const rows=all('article').map(a=>[a.querySelector('input').checked,a.querySelector('textarea').value]);
   const link=document.createElement('a');link.download='gityar.json';
-  link.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,rows})],{type:'application/json'}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)
+  link.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,rows,study:Object.fromEntries(Object.keys(localStorage).filter(k=>/^gy:(goal|quiz:\d+|time:[0-9-]+|star:START\.htmlt\d+)$/.test(k)).map(k=>[k,localStorage.getItem(k)]))})],{type:'application/json'}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)
  };
  const loadBtn=document.createElement('button');loadBtn.textContent='بازیابی';tools.append(loadBtn);
  loadBtn.onclick=()=>{
   const file=document.createElement('input');file.type='file';file.accept='.json';
   file.onchange=async()=>{try{
-   const {version,rows}=JSON.parse(await file.files[0].text());
+   const {version,rows,study}=JSON.parse(await file.files[0].text());
    if(version!==1||!Array.isArray(rows)||rows.length!==70||!rows.every(r=>Array.isArray(r)&&typeof r[0]==='boolean'&&typeof r[1]==='string'))throw Error();
    if(!confirm('تیک‌ها و یادداشت‌ها با نسخه پشتیبان جایگزین شوند؟'))return;
-   all('article').forEach((a,i)=>{const c=a.querySelector('input');c.checked=rows[i][0];c.onchange();a.querySelector('textarea').value=rows[i][1];save(a.id,rows[i][1])})
+   if(study&&typeof study==='object'){
+   for(const [k,v] of Object.entries(study)){
+    if(/^gy:(goal|quiz:\d+|time:[0-9-]+|star:START\.htmlt\d+)$/.test(k)&&/^\d{1,6}$/.test(v))localStorage.setItem(k,v)
+   }}
+   all('article').forEach((a,i)=>{const c=a.querySelector('input');c.checked=rows[i][0];c.onchange();a.querySelector('textarea').value=rows[i][1];save(a.id,rows[i][1])});location.reload()
   }catch{alert('فایل پشتیبان معتبر نیست')}};file.click()
  }
 })();
